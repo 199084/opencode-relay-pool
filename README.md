@@ -1,7 +1,7 @@
 # opencode-relay-pool
 
 [![npm version](https://img.shields.io/npm/v/opencode-relay-pool.svg?color=blue)](https://www.npmjs.com/package/opencode-relay-pool)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![OpenCode Version](https://img.shields.io/badge/OpenCode-%3E%3D1.4.0-blueviolet.svg)](https://opencode.ai)
 
 面向 [OpenCode](https://opencode.ai) 的企业级 OpenAI 兼容中转站集成插件。集成了 **动态模型自动发现** 与 **多 Key 故障转移（Failover）账号池**，解决自建网关或第三方中转站模型频繁变动、多 Key 手工配置繁琐、限流（429）无缝切换等痛点。
@@ -133,4 +133,4 @@ npm install opencode-relay-pool
 
 ## 开源协议
 
-本项目基于 [MIT 协议](LICENSE) 开源。
+本项目采用 [MITNC-1.0 许可](LICENSE)。MITNC-1.0 is a custom source-available license, not an OSI-approved Open Source license. It applies only to material the repository's copyright holders are entitled to license; third-party and upstream material remains subject to its own terms.
